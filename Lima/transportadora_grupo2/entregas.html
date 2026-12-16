@@ -24,6 +24,7 @@
 
   <main class="container my-4">
     <h2 class="text-primary mb-4">Controle de Entregas</h2>
+
     <section class="bg-white p-4 border rounded mb-5">
       <h3 class="h5 text-primary mb-3">Realizar Novo Pedido de Entrega</h3>
       
@@ -63,36 +64,25 @@
       </form>
       <p id="pedido-criado" class="text-success mt-3 mb-0"><strong>Aviso:</strong> Pedido registrado visualmente na fila de despacho.</p>
     </section>
+
     <section class="bg-white p-4 border rounded">
       <h3 class="h5 text-primary mb-3">Entregas em Andamento</h3>
 
-      <table class="table table-bordered">
-        <thead class="table-dark">
-          <tr>
-            <th>Pedido</th>
-            <th>Cliente</th>
-            <th>Carga</th>
-            <th>Motorista Designado</th>
-            <th>Status</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>#PED-501</td>
-            <td>Distribuidora Minas Gerais</td>
-            <td>#CG-103 (Alimentos)</td>
-            <td>Roberto Almeida</td>
-            <td><span class="badge bg-warning text-dark">Em Trânsito</span></td>
-          </tr>
-          <tr>
-            <td>#PED-502</td>
-            <td>Supermercado Bom Preço</td>
-            <td>#CG-101 (Eletrônicos)</td>
-            <td>Carlos Eduardo</td>
-            <td><span class="badge bg-success">Entregue</span></td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="border-bottom pb-3 mb-3">
+        <h3 class="h6">Pedido #PED-501</h3>
+        <p class="mb-1"><strong>Cliente:</strong> Distribuidora Minas Gerais</p>
+        <p class="mb-1"><strong>Carga:</strong> #CG-103 (Alimentos)</p>
+        <p class="mb-1"><strong>Motorista Designado:</strong> Roberto Almeida</p>
+        <p class="mb-0"><strong>Status:</strong> <span class="badge bg-warning text-dark">Em Trânsito</span></p>
+      </div>
+
+      <div>
+        <h3 class="h6">Pedido #PED-502</h3>
+        <p class="mb-1"><strong>Cliente:</strong> Supermercado Bom Preço</p>
+        <p class="mb-1"><strong>Carga:</strong> #CG-101 (Eletrônicos)</p>
+        <p class="mb-1"><strong>Motorista Designado:</strong> Carlos Eduardo</p>
+        <p class="mb-0"><strong>Status:</strong> <span class="badge bg-success">Entregue</span></p>
+      </div>
     </section>
   </main>
   <footer class="bg-dark text-white text-center p-3 mt-5">

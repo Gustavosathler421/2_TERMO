@@ -1,14 +1,14 @@
-const entrada = require("readline-sync");
+const entrada = require('readline-sync');
 
-const nome = entrada.question("Nome: ");
-const media = entrada.questionFloat("Media: ");
+const nome = entrada.question("Nome do Aluno: ");
+const media = entrada.questionFloat("media: ");
 
-if (media < 0 || media > 100) {
-    console.log("Nota invalida.");
-} else if (media >= 70) {
-    console.log(`${nome}: Aprovado`);
-} else if (media >= 50) {
-    console.log(`${nome}: Recuperacao`);
+console.log(`\nMedia final de ${nome}: ${media.toFixed(1)}`);
+
+if (media >= 70)  {
+    console.log("SITUACAO: APROVADO!");
+} else if (media >= 50 && media < 70) {
+    console.log("SITUACAO: RECUPERACAO");
 } else {
-    console.log(`${nome}: Reprovado`);
+    console.log("SITUACAO: REPROVADO");
 }
